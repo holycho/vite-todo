@@ -1,0 +1,39 @@
+{
+  "AppName": "Todo List",
+  "Greeting": "Hi，welcome to Todo List system",
+  "Title": "Title",
+  "Content": "Content",
+  "Priority": "Priority",
+  "P_Val": {
+    "p-0": "Emergency",
+    "p-1": "High",
+    "p-2": "Middle",
+    "p-3": "Low"
+  },
+  "Time": "Time",
+  "Add": "Add",
+  "Modify": "Modify",
+  "Delete": "Delete",
+  "Reset": "Reset",
+  "Clear": "Clear",
+  "Export": {
+    "AsXLSX": "Export as XLSX"
+  },
+  "Message": {
+    "Add_Ok": " is added！",
+    "Modify_Ok": " is modified！",
+    "Delete_Ok": " is deleted！"
+  },
+  "Message_Type": {
+    "System": "System"
+  },
+  "Button": {
+    "Save": "Save",
+    "Cancel": "Cancel"
+  },
+  "Sort": {
+    "ByTimeAsc": "Acsending Time",
+    "ByTimeDesc": "Decsending Time",
+    "ByPriority": "Priority"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "AppName": "待辦清單",
+  "Greeting": "您好，歡迎使用線上待辦系統",
+  "Title": "標題",
+  "Content": "內容",
+  "Priority": "優先權",
+  "P_Val": {
+    "p-0": "緊急",
+    "p-1": "高",
+    "p-2": "中",
+    "p-3": "低"
+  },
+  "Time": "時間",
+  "Add": "新增",
+  "Modify": "修改",
+  "Delete": "刪除",
+  "Reset": "重置",
+  "Clear": "清除",
+  "Export": {
+    "AsXLSX": "匯出 XLSX 檔"
+  },
+  "Message": {
+    "Add_Ok": "已新增成功！",
+    "Modify_Ok": "已修改完成！",
+    "Delete_Ok": "已刪除成功！"
+  },
+  "Message_Type": {
+    "System": "系統提示"
+  },
+  "Button": {
+    "Save": "儲存",
+    "Cancel": "取消"
+  },
+  "Sort": {
+    "ByTimeAsc": "時間升序",
+    "ByTimeDesc": "時間降序",
+    "ByPriority": "優先權"
+  }
+}

@@ -1,0 +1,79 @@
+.header {
+  background-color: rgb(149, 210, 231);
+
+  &__title {
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.control-panel {
+  background: radial-gradient(circle at center, rgb(230, 249, 253), rgb(149, 210, 231));
+}
+
+.icon:hover {
+  opacity: 0.6;
+  color: blue;
+}
+
+// BEM 命名規則
+.todo {
+  min-height: 300px;
+
+  // Element Level
+  .todo__circle {
+    position: relative;
+    border-radius: 15px;
+    width: 25px;
+    min-width: 25px;
+    height: 25px;
+
+    // Modifier Level
+    &--red {
+      border: 1px solid red;
+    }
+
+    &--orange {
+      border: 1px solid orange;
+    }
+
+    &--blue {
+      border: 1px solid blue;
+    }
+
+    &--green {
+      border: 1px solid green;
+    }
+  }
+
+  // Element Level
+  .todo__img {
+    position: absolute;
+    left: 4px;
+    font-size: 1rem;
+
+    // Modifier Level
+    &--rotate {
+      transform: rotate(10deg);
+    }
+
+    &--top-minus-2 {
+      top: -2px;
+    }
+
+    &--red {
+      color: red;
+    }
+
+    &--orange {
+      color: orange;
+    }
+
+    &--blue {
+      color: blue;
+    }
+
+    &--green {
+      color: green;
+    }
+  }
+}
